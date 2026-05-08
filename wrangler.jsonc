@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wedding-app",
+  "compatibility_date": "2025-09-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "build": {
+    "command": "npm run build",
+    "cwd": ".",
+    "watch_paths": ["src/**/*.{ts,tsx}"]
+  }
+}
